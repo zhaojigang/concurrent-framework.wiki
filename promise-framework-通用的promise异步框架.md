@@ -101,7 +101,7 @@ promise-framework是一个从netty抽取出来的通用promise异步框架，并
 
 ## 二、代码架构图
 
-![](![Alt pic](http://chuantu.biz/t6/346/1532174497x-1566661044.png))
+![Alt pic](http://chuantu.biz/t6/346/1532174497x-1566661044.png)
 
 说明：
 
